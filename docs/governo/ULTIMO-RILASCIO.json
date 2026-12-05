@@ -1,0 +1,7 @@
+{
+  "versione": "0.71.0",
+  "data_utc": "2026-11-16T06:46:01Z",
+  "commit_main": "74e02d8275abbee13535c94ae9c0ad0a2df3cddc",
+  "fonte": "src/versione.ts (GAME_VERSION) e commit «Rilascio 0.71.0» su main",
+  "nota": "Lo aggiorna solo il treno di rilascio, al passo 6 di docs/governo/CONSEGNE.md (D-285)."
+}

@@ -6,7 +6,7 @@ Gioco Android a missioni, offline. Storia: docs/BIBBIA.md. Policy: docs/REGOLE_P
 - Il PO (Antonio) parla solo con la sessione principale; la sessione principale dirige le altre.
 - Sempre in italiano, dando del tu al PO.
 - Ogni risposta al PO inizia con «Lotto in corso: … · Voci toccate: PO-… · Richieste nuove registrate: PO-…».
-- Ogni domanda al PO si fa con il questionario a scelte (2-4 opzioni, consigliata per prima, costi di ciascuna), mai in testo libero.
+- Ogni domanda al PO si fa con il questionario a passi, una scheda per domanda (almeno 3 opzioni, consigliata per prima, costi di ciascuna), mai in testo libero; niente domande fra le 23 e le 7 (Roma) (D-285).
 - Il progetto lavora in cloud: sessioni su claude.ai/code sul repository GitHub, non in locale.
 
 ## Verità
@@ -61,7 +61,7 @@ Gioco Android a missioni, offline. Storia: docs/BIBBIA.md. Policy: docs/REGOLE_P
 
 ## Sessioni e git
 - Sessioni parallele: collaudatrice (sola lettura), sviluppatrice (compiti delimitati), rilascio; ognuna sul suo ramo, con prompt autosufficiente.
-- Solo la sessione principale promuove su main.
+- Solo il thread «treno di rilascio» unisce su main e pubblica (D-285, docs/governo/CONSEGNE.md).
 - Commit piccoli e chiari; mai force push, mai rebase di rami condivisi.
 - Segreti (keystore, chiavi Play Console, token, password, .env) mai letti, stampati o committati; Play Console la usa solo il PO.
 - Gioco offline, nessun dato personale, nessuna pubblicità invasiva.
